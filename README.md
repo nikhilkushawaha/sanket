@@ -56,7 +56,7 @@ A perfectly balanced dataset of **36,000 images** (1,000 per class) trained on K
 
 Due to GitHub file-size limits, the trained model files are hosted on Google Drive:
 
-👉 **[Download from Google Drive](https://drive.google.com/drive/folders/1yIj51d1Ds4gmTCnARXYEkGqHteXmuuXH?usp=sharing)**
+👉 **[Download from Google Drive](https://drive.google.com/drive/folders/1sE019MdjpUo358wCiCn_7j7xD4vKVuts?usp=sharing)**
 
 Place the downloaded files as follows:
 
@@ -74,7 +74,7 @@ sanket2.O/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/sanket.git
+git clone https://github.com/nikhilkushawaha/sanket.git
 cd sanket
 ```
 
