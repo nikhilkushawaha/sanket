@@ -1,0 +1,11 @@
+# AI Hand Gesture Recognition — Requirements
+# Install with: pip install -r requirements.txt
+
+tensorflow==2.19.0
+opencv-python==4.10.0.84
+mediapipe==0.10.9
+customtkinter==5.2.2
+pillow==10.4.0
+pyttsx3==2.98
+pyspellchecker==0.8.1
+numpy==1.26.4

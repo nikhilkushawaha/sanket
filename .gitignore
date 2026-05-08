@@ -1,0 +1,27 @@
+# --- 1. Virtual Environment ---
+venv/
+env/
+bin/
+lib/
+include/
+
+# --- 2. Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- 3. Large Model & Data Files (download from Google Drive) ---
+best_gesture_model.keras
+*.tflite
+*.tflite_disabled
+*.zip
+original_images/
+
+# --- 4. Duplicate / Temp Files ---
+label_map copy.json
+
+# --- 5. System Junk ---
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
